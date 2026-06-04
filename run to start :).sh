@@ -91,3 +91,4 @@ echo "🖥️  Local URL:   http://localhost:8081"
 echo ""
 echo "⚠️  Keep this terminal open to stay live!"
 echo "================================================"
+# done :) 
